@@ -1,0 +1,20 @@
+{
+  "name": "bluesky",
+  "package": "bluesky",
+  "version": "1.0.0",
+  "title": "مكتبة bluesky — مكتبة bluesky للغة APL للغة APL",
+  "description": "مكتبة bluesky للغة APL. كلمات عربية للغة APL تلف حزمة bluesky.",
+  "entry": "bluesky_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "bluesky"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bluesky"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bluesky"
+}
